@@ -1,0 +1,6 @@
+{
+  "name": "驗車提醒小幫手",
+  "description": "自動計算汽車、大型重機與機車排氣定檢區間，追蹤倒數並一鍵匯入手機行事曆 (.ics)。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
